@@ -1,4 +1,4 @@
-Welcome to the Meeting-1 wiki!
+Welcome to the Meeting-1 page.
 
 During the first Meetup, Dominique talked us about approach to the development of Enterprise Application through Unity. A very interesting meetup of which you can find more details here:
 
